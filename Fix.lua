@@ -669,4 +669,5 @@ game.StarterGui:SetCore("SendNotification", {
 
 print("📱 LAG REDUCER PRO by Khỉ Cam - Loaded!")
 print("✅ Hỗ trợ 18 dòng máy phổ biến!")
+
 print("🎮 Tối ưu FPS, Graphics, Effects tự động!")
